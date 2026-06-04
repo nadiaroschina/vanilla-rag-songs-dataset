@@ -1,0 +1,8 @@
+[server]
+# Отключаем file-watcher: transformers подтягивает 100+ vision-моделей,
+# которые watcher пытается просканировать и спамит ошибками
+# про отсутствующий torchvision. Для нашего RAG (только текст) это не нужно.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false

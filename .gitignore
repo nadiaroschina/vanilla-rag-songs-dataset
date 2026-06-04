@@ -1,0 +1,24 @@
+.venv/
+.python-version
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Сырые данные (скачиваются из Kaggle, не коммитим)
+data/raw/song_lyrics.csv
+data/raw/*.csv
+
+# Промежуточные артефакты
+data/processed/
+
+# Индекс (пересобирается локально)
+data/index/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit (но коммитим project-level config)
+.streamlit/*
+!.streamlit/config.toml
